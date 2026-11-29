@@ -4,7 +4,7 @@
     "subType": "아파트",
     "dealType": "월세",
     "title": "도안수목토아파트 114동 1701호",
-    "location": "대전광역시 서구 도안동",
+    "location": "도안 수목토아파트 114동",
     "price": "보증금 3,000만원 / 140만원",
     "priceNumber": 0,
     "floorType": "A-Type",
@@ -69,7 +69,8 @@
     "lng": 127.243774337648,
     "contact": "010-6480-8287",
     "mapImageUrl": "",
-    "id": "PROP-725042"
+    "id": "PROP-725042",
+    "_updatedAt": 1795983596415
   },
   {
     "type": "주거",
@@ -91,9 +92,10 @@
     "lat": 36.3236309850031,
     "lng": 127.346740231544,
     "contact": "010-6480-8287",
-    "mapImageUrl": "",
+    "mapImageUrl": "images/D-Type-Plan03.webp",
     "id": "PROP-812414",
-    "floorType": "D-Type"
+    "floorType": "D-Type",
+    "_updatedAt": 1795983906051
   },
   {
     "type": "주거",
@@ -117,6 +119,7 @@
     "contact": "010-6480-8287",
     "mapImageUrl": "images/B-Type-Plan03.png",
     "id": "PROP-717566",
-    "floorType": "B-Type"
+    "floorType": "B-Type",
+    "_updatedAt": 1795984379669
   }
 ]
